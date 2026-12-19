@@ -1,0 +1,52 @@
+{
+  "kozilek": {
+    "name": "Kozilek, the Great Distortion",
+    "artist": "Aleksi Briclot",
+    "source": "https://scryfall.com/card/cmm/2/kozilek-the-great-distortion?utm_source=api"
+  },
+  "adeline": {
+    "name": "Adeline, Resplendent Cathar",
+    "artist": "Bryan Sola",
+    "source": "https://scryfall.com/card/tdc/108/adeline-resplendent-cathar?utm_source=api"
+  },
+  "urza": {
+    "name": "Urza, Lord High Artificer",
+    "artist": "Grzegorz Rutkowski",
+    "source": "https://scryfall.com/card/cmm/130/urza-lord-high-artificer?utm_source=api"
+  },
+  "sheoldred": {
+    "name": "Sheoldred, the Apocalypse",
+    "artist": "Chris Rahn",
+    "source": "https://scryfall.com/card/dmu/107/sheoldred-the-apocalypse?utm_source=api"
+  },
+  "xenagos": {
+    "name": "Xenagos, God of Revels",
+    "artist": "Jason Chan",
+    "source": "https://scryfall.com/card/lcc/295/xenagos-god-of-revels?utm_source=api"
+  },
+  "veyran": {
+    "name": "Veyran, Voice of Duality",
+    "artist": "Mathias Kollros",
+    "source": "https://scryfall.com/card/soc/337/veyran-voice-of-duality?utm_source=api"
+  },
+  "meren": {
+    "name": "Meren of Clan Nel Toth",
+    "artist": "Mark Winters",
+    "source": "https://scryfall.com/card/tdc/297/meren-of-clan-nel-toth?utm_source=api"
+  },
+  "atraxa": {
+    "name": "Atraxa, Praetors' Voice",
+    "artist": "Victor Adame Minguez",
+    "source": "https://scryfall.com/card/2xm/190/atraxa-praetors-voice?utm_source=api"
+  },
+  "ur-dragon": {
+    "name": "The Ur-Dragon",
+    "artist": "Jaime Jones",
+    "source": "https://scryfall.com/card/cmm/361/the-ur-dragon?utm_source=api"
+  },
+  "elsha": {
+    "name": "Elsha of the Infinite",
+    "artist": "G-host Lee",
+    "source": "https://scryfall.com/card/2x2/208/elsha-of-the-infinite?utm_source=api"
+  }
+}
